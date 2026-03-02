@@ -557,9 +557,9 @@ export const sidebarLayoutConfig: SidebarLayoutConfig = {
 			// 移动端断点：屏幕宽度小于768px
 			mobile: 768,
 			// 平板端断点：屏幕宽度小于1280px
-			tablet: 1280,
+			tablet: 1200,
 			// 桌面端断点：屏幕宽度小于1280px
-			desktop: 1280,
+			desktop: 1200,
 		},
 		// 不同设备的布局模式
 		//hidden:不显示侧边栏(桌面端)   drawer:抽屉模式(移动端不显示)   sidebar:显示侧边栏
